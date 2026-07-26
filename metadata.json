@@ -1,0 +1,6 @@
+{
+  "name": "SCAMTORCII PRO",
+  "description": "Professional 3D Torch App with instant auto-light, tactile metallic beam switch, strobe FX, and VIP subscription controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

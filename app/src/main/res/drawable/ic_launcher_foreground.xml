@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Beam rays -->
+    <path
+        android:pathData="M38,22 L18,10 M54,18 L54,6 M70,22 L88,10"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FFD700"
+        android:strokeLineCap="round" />
+
+    <!-- Flashlight Head & Lens -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M34,30 C34,26 74,26 74,30 L66,48 L42,48 Z" />
+    
+    <!-- Lens Glow center -->
+    <path
+        android:fillColor="#FFF8DC"
+        android:pathData="M40,30 C40,28 68,28 68,30 C68,32 40,32 40,30 Z" />
+
+    <!-- Handle Cylindrical Body -->
+    <path
+        android:fillColor="#E6B800"
+        android:pathData="M43,48 L65,48 L63,82 C63,85 45,85 45,82 Z" />
+
+    <!-- Grip Rings -->
+    <path
+        android:pathData="M44,56 L64,56 M44,63 L64,63 M44,70 L64,70"
+        android:strokeWidth="2"
+        android:strokeColor="#B38F00" />
+
+    <!-- 3D Power Button on Switch -->
+    <path
+        android:fillColor="#FF3B30"
+        android:pathData="M51,50 L57,50 L57,54 L51,54 Z" />
+</vector>
